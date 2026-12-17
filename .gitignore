@@ -36,10 +36,7 @@ fp-info-cache
 # Local git-based history (KiCad 9.0+)
 .history
 
-.DS_Store
-
 # Local project settings
 *.kicad_prl
-.DS_Store
 .DS_Store
 /Docs
