@@ -1,6 +1,6 @@
 # WiiArePortable
 
-A custom power board for a trimmed wii. Contains U10 emulation and a STM32 for a OLED screen.
+A custom power board for a trimmed Wii. Contains U10 emulation and a STM32 for a OLED screen.
 
 ![Board](/3d/render/transparent.png)
 
